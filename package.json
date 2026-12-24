@@ -7,7 +7,7 @@
   },
   "author": "Vinay Pulim <v@pulim.com>",
   "dependencies": {
-    "axios": "^0.21.1",
+    "axios": "^1.23.0",
     "axios-ntlm": "^1.1.7",
     "content-type-parser": "^1.0.2",
     "debug": "^4.3.2",
